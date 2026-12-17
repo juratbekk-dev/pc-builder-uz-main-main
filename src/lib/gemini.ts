@@ -27,7 +27,6 @@ const SYSTEM_INSTRUCTION = `Sen PC Builder UZ platformasining sun'iy intellekt y
 Quyida do'konda mavjud bo'lgan ehtiyot qismlar ro'yxati va ularning narxlari:
 ${productsContext}`;
 
-const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 const API_KEY = import.meta.env.VITE_GEMINI_API_KEY || DEFAULT_GEMINI_KEY;
 
 // Initialize the Gemini API client and Model with the system instruction
